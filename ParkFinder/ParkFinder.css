@@ -34,28 +34,37 @@ main {
 
     height: 80vw;
     width: 100%;
-
+    border-bottom: 2px solid #000000;
 }
 .title {
     color: var(--primary-color);
     
 }
 .searchBox {
+    width: 80vw;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    padding: 2vw;
+    /* padding: 1vw; */
     background-color: var(--accent-color-2);
     border: 2px solid var(--secondary-color)
 }
 .searchBox p {
     font-size: 0.60em;
 }
+.searchBox input {
+    margin-top: 5vw;
+    margin-bottom: 10vw;
+}
+.searchBox button {
+    margin-bottom: 10vw;
+}
 #resultRegion {
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: 100%;
 
 }
 .ParkBox {
@@ -64,7 +73,8 @@ main {
     align-items: center;
 
     background-color: beige;
-    padding: 2px;
+    padding: 5px;
+    margin: 5vw;
 }
 .parkImage {
     width: 90%;
