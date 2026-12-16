@@ -1,0 +1,83 @@
+:root {
+    --primary-color: #edae49;
+    --secondary-color: #000000;
+	--accent-color-1: #ba1f33;
+	--accent-color-2: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    /* background-color: violet; */
+}
+header {
+    height: 20vw;
+    background-color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid#ffffff;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    /* background-color: violet; */
+}
+.searchRegion {
+    background-image: url(https://www.nps.gov/npgallery/GetAsset/b8e23b68-1dd8-b71c-07c5-a458df66db4c/proxy/hires?);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: 80vw;
+    width: 100%;
+
+}
+.title {
+    color: var(--primary-color);
+    
+}
+.searchBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw;
+    background-color: var(--accent-color-2);
+    border: 2px solid var(--secondary-color)
+}
+.searchBox p {
+    font-size: 0.60em;
+}
+#resultRegion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.ParkBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: beige;
+    padding: 2px;
+}
+.parkImage {
+    width: 90%;
+}
+
+
+
+
+title {
+    font-size: 2em;
+}
+
+@media screen and (min-width: 700px) {
+
+
+}
